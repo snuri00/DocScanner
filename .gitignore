@@ -1,0 +1,11 @@
+.claude/
+CLAUDE.md
+build/
+.dart_tool/
+.packages
+*.iml
+.idea/
+.metadata
+.flutter-plugins
+.flutter-plugins-dependencies
+.DS_Store
